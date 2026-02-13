@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard IT</title>
+              <link rel="stylesheet" href="style.css">">
+</head>
+<body>
+
+<div class="container mt-4">
+    <h2>Tableau des équipements</h2>
+
+    <div class="row mt-4">
+        <div class="col-md-3">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <h6>Total équipements</h6>
+                    <h3>{{ kpis.total_assets }}</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <h6>En service</h6>
+                    <h3>{{ kpis.active_assets }}</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-danger text-white">
+                <div class="card-body">
+                    <h6>En panne</h6>
+                    <h3>{{ kpis.broken_assets }}</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+            <div class="card bg-danger text-white">
+                <div class="card-body">
+                    <h6>Hors service</h6>
+                    <h3>{{ kpis.out_of_service_assets }}</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark">
+                <div class="card-body">
+                    <h6>Maintenance</h6>
+                    <h3>{{ kpis.maintenance_assets }}</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
